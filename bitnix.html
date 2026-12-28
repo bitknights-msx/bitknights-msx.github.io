@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es" data-title-key="title_sec">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BitNix — ??? | Bit Knights</title>
+  <meta name="description" content="BitNix: algo grande está despertando en tu MSX. Revelación en directo en la próxima RU.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BitNix — Proyecto clasificado | Bit Knights">
+  <meta property="og:description" content="Algo grande está despertando en tu MSX.">
+  <meta property="og:image" content="https://bitknights-msx.github.io/img/casco-bitknights.png">
+  <meta property="og:url" content="https://bitknights-msx.github.io/bitnix.html">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    .teaser-wrap {
+      position: relative;
+      min-height: calc(100vh - 64px - 88px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 64px 0 72px;
+      background: #03050a;
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .teaser-halo {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 52% 48% at 50% 42%, rgba(56, 189, 248, 0.17), transparent 72%),
+        radial-gradient(ellipse 38% 36% at 78% 72%, rgba(229, 57, 53, 0.1), transparent 72%);
+      animation: teaser-pulso 6s ease-in-out infinite alternate;
+    }
+
+    .teaser-scan {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.025) 0px,
+        rgba(255, 255, 255, 0.025) 1px,
+        transparent 1px,
+        transparent 4px
+      );
+      opacity: 0.55;
+    }
+
+    @keyframes teaser-pulso {
+      from { opacity: 0.72; }
+      to   { opacity: 1; }
+    }
+
+    .teaser-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .teaser-casco {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      box-shadow: 0 0 36px rgba(56, 189, 248, 0.24);
+      object-fit: cover;
+    }
+
+    .teaser-tag {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.2em;
+      color: var(--cian);
+      padding: 5px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      background: rgba(56, 189, 248, 0.08);
+      margin-bottom: 24px;
+    }
+
+    .teaser-consola {
+      text-align: left;
+      background: rgba(6, 11, 20, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: var(--radio);
+      padding: 18px 22px;
+      margin: 0 auto 30px;
+      max-width: 580px;
+      font-family: var(--mono);
+      font-size: 0.9rem;
+      line-height: 1.85;
+      color: #b7e3ff;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65), inset 0 0 24px rgba(56, 189, 248, 0.06);
+    }
+
+    .teaser-linea {
+      opacity: 0;
+      animation: teaser-aparece 0.5s ease forwards;
+      margin: 0;
+    }
+
+    .teaser-linea:nth-child(1) { animation-delay: 0.2s; }
+    .teaser-linea:nth-child(2) { animation-delay: 0.9s; color: #fde68a; }
+    .teaser-linea:nth-child(3) { animation-delay: 1.6s; color: #fca5a5; }
+    .teaser-linea:nth-child(4) { animation-delay: 2.3s; color: #86efac; }
+
+    @keyframes teaser-aparece {
+      from { opacity: 0; transform: translateY(4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .teaser-cursor {
+      display: inline-block;
+      width: 9px;
+      height: 1.05em;
+      background: var(--cian);
+      vertical-align: -2px;
+      margin-left: 6px;
+      animation: teaser-parpadeo 1s step-end infinite;
+    }
+
+    @keyframes teaser-parpadeo {
+      50% { opacity: 0; }
+    }
+
+    .teaser-titulo {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+      color: #fff;
+      text-shadow: 0 0 32px rgba(56, 189, 248, 0.25);
+    }
+
+    .teaser-texto {
+      font-size: 1.08rem;
+      color: #c5d4ea;
+      max-width: 620px;
+      margin: 0 auto 30px;
+      line-height: 1.65;
+    }
+
+    .teaser-datos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 640px;
+      margin: 0 auto 32px;
+    }
+
+    .teaser-dato {
+      background: rgba(14, 21, 34, 0.85);
+      border: 1px solid var(--borde-fuerte);
+      border-radius: 10px;
+      padding: 14px 12px;
+    }
+
+    .teaser-dato span {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      color: var(--secundario);
+      margin-bottom: 4px;
+    }
+
+    .teaser-dato strong {
+      font-family: var(--mono);
+      font-size: 0.92rem;
+      color: #fff;
+    }
+
+    .teaser-cta {
+      justify-content: center;
+      margin-top: 0;
+    }
+
+    @media (max-width: 640px) {
+      .teaser-datos {
+        grid-template-columns: 1fr;
+      }
+      .teaser-consola {
+        font-size: 0.82rem;
+        padding: 14px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a class="marca" href="index.html">
+        <img src="img/casco-bitknights.png" alt="Casco de Bit Knights" width="36" height="36">
+        <span>BIT KNIGHTS</span>
+      </a>
+      <div class="cabecera-acciones">
+        <nav class="nav" id="navPrincipal" aria-label="Navegación principal">
+          <a href="index.html" data-i18n="nav_noticias">Noticias</a>
+          <a href="giles-odyssey.html" data-i18n="nav_giles">Giles' Odyssey</a>
+          <a class="activo" href="bitnix.html" data-i18n="nav_bitnix">BitNix</a>
+          <a class="nav-gh" href="https://github.com/bitknights-msx" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn activo" type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="teaser-wrap">
+      <div class="teaser-halo" aria-hidden="true"></div>
+      <div class="teaser-scan" aria-hidden="true"></div>
+
+      <div class="contenedor teaser-inner">
+        <img class="teaser-casco" src="img/casco-bitknights.png" alt="Bit Knights" width="84" height="84">
+        <div class="teaser-tag" data-i18n-html="sec_tag">TRANSMISIÓN CLASIFICADA &middot; BIT KNIGHTS</div>
+
+        <div class="teaser-consola" aria-label="Terminal">
+          <p class="teaser-linea" data-i18n="sec_l1">&gt; VERIFICANDO HARDWARE MSX... OK</p>
+          <p class="teaser-linea" data-i18n="sec_l2">&gt; CARGANDO BITNIX [CLASIFICADO]...</p>
+          <p class="teaser-linea" data-i18n="sec_l3">&gt; NIVEL DE ACCESO: RESTRINGIDO</p>
+          <p class="teaser-linea"><span data-i18n="sec_l4">&gt; REVELACIÓN: PRÓXIMA RU MSX</span><span class="teaser-cursor" aria-hidden="true"></span></p>
+        </div>
+
+        <h1 class="teaser-titulo" data-i18n="sec_h1">BitNix: algo grande está despertando en tu MSX.</h1>
+        <p class="teaser-texto" data-i18n="sec_p">
+          Llevamos meses trabajando en secreto en nuestro proyecto más ambicioso. No vamos a decir qué es todavía,
+          solo una cosa: cuando lo veas encendido en directo, cambiará lo que creías posible en esta máquina.
+        </p>
+
+        <div class="teaser-datos">
+          <div class="teaser-dato">
+            <span data-i18n="sec_k1">PROYECTO</span>
+            <strong data-i18n="sec_v1">BITNIX [ ??? ]</strong>
+          </div>
+          <div class="teaser-dato">
+            <span data-i18n="sec_k2">DESTINO</span>
+            <strong data-i18n="sec_v2">MSX2 / NEXT GEN</strong>
+          </div>
+          <div class="teaser-dato">
+            <span data-i18n="sec_k3">ESTRENO</span>
+            <strong data-i18n="sec_v3">EN DIRECTO EN LA RU</strong>
+          </div>
+        </div>
+
+        <div class="acciones teaser-cta">
+          <a class="btn btn-borde" href="giles-odyssey.html" data-i18n="sec_cta">Mientras tanto, juega a Giles' Odyssey</a>
+          <a class="btn btn-azul" href="index.html" data-i18n="sec_cta_news">Volver a noticias</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-inner">
+      <div class="footer-marca">
+        <img src="img/casco-bitknights.png" alt="" width="28" height="28">
+        <span data-i18n-html="sec_foot">&copy; 2026 Bit Knights &middot; BitNix</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_noticias">Noticias</a>
+        <a href="giles-odyssey.html" data-i18n="nav_giles">Giles' Odyssey</a>
+        <a href="https://github.com/bitknights-msx" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="noticias.js"></script>
+</body>
+</html>

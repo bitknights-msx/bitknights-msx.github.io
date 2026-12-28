@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es" data-title-key="title_home">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bit Knights — Noticias y desarrollo indie para MSX2</title>
+  <meta name="description" content="Portada oficial de Bit Knights: noticias y avances de Giles' Odyssey y nuestro proyecto sorpresa BitNix para MSX2.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bit Knights — Desarrollo indie para MSX2">
+  <meta property="og:description" content="Noticias y novedades de nuestros proyectos para MSX2 / Z80: Giles' Odyssey y BitNix.">
+  <meta property="og:image" content="https://bitknights-msx.github.io/img/logo-bitknights.jpg">
+  <meta property="og:url" content="https://bitknights-msx.github.io/">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a class="marca" href="index.html">
+        <img src="img/casco-bitknights.png" alt="Casco de Bit Knights" width="36" height="36">
+        <span>BIT KNIGHTS</span>
+      </a>
+      <div class="cabecera-acciones">
+        <nav class="nav" id="navPrincipal" aria-label="Navegación principal">
+          <a class="activo" href="index.html" data-i18n="nav_noticias">Noticias</a>
+          <a href="giles-odyssey.html" data-i18n="nav_giles">Giles' Odyssey</a>
+          <a href="bitnix.html" data-i18n="nav_bitnix">BitNix</a>
+          <a class="nav-gh" href="https://github.com/bitknights-msx" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn activo" type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA COMPACTA + ACCESO A PROYECTOS -->
+    <section class="hero-home">
+      <div class="hero-halo" aria-hidden="true"></div>
+      <div class="contenedor hero-inner">
+        <div class="hero-logo-compact">
+          <img src="img/logo-bitknights.jpg" alt="Bit Knights" width="1200" height="600">
+        </div>
+        <p class="hero-kicker" data-i18n-html="home_kicker">ESTUDIO INDIE &middot; Z80 &middot; MSX2</p>
+        <p class="hero-lema" data-i18n="home_lema">Noticias, avances y lanzamientos de nuestros proyectos para MSX2.</p>
+
+        <div class="accesos-proyectos">
+          <a class="acceso-card acceso-card-fuego" href="giles-odyssey.html">
+            <div class="acceso-thumb">
+              <img class="pixel" src="img/giles-titulo.png" alt="Giles' Odyssey">
+            </div>
+            <div class="acceso-body">
+              <p class="etiqueta etiqueta-fuego" data-i18n-html="home_giles_tag">VIDEOJUEGO &middot; MSX2</p>
+              <h3>Giles' Odyssey &rarr;</h3>
+              <p data-i18n="home_giles_desc">Sinopsis, fichas de personajes, capturas reales en openMSX y demo jugable.</p>
+            </div>
+          </a>
+
+          <a class="acceso-card acceso-card-azul" href="bitnix.html">
+            <div class="acceso-thumb">
+              <img class="pixel" src="img/giles-bitknights-msx.png" alt="BitNix — Proyecto clasificado">
+            </div>
+            <div class="acceso-body">
+              <p class="etiqueta etiqueta-azul" data-i18n-html="home_bitnix_tag">PROYECTO CLASIFICADO &middot; MSX</p>
+              <h3>BitNix &rarr;</h3>
+              <p data-i18n="home_bitnix_desc">Algo grande está despertando en tu MSX. Revelación en directo en la próxima RU.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTICIAS Y AVANCES (PROTAGONISTA DE LA HOME) -->
+    <section class="seccion" id="noticias">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <p class="etiqueta etiqueta-rojo" data-i18n="home_news_tag">ACTUALIDAD</p>
+          <h2 data-i18n="home_news_h2">Noticias y avances</h2>
+          <p class="subtitulo" data-i18n="home_news_sub">Últimos hitos, versiones publicadas y novedades de BitNix y Giles' Odyssey.</p>
+        </div>
+
+        <div class="filtros" role="group" aria-label="Filtrar noticias por proyecto">
+          <button class="filtro-btn activo" type="button" data-filtro="todas" data-i18n="filter_all">Todas</button>
+          <button class="filtro-btn" type="button" data-filtro="Giles' Odyssey">Giles' Odyssey</button>
+          <button class="filtro-btn" type="button" data-filtro="BitNix">BitNix</button>
+        </div>
+
+        <div class="lista-noticias" id="listaNoticias"></div>
+        <noscript>
+          <div class="noticia-card">
+            <div class="noticia-cuerpo">
+              <p class="noticia-meta"><span>28/12/2026</span><span class="noticia-tag">Bit Knights</span></p>
+              <h3 data-i18n="noscript_news_h3">Nueva web multipágina de Bit Knights</h3>
+              <p data-i18n-html="noscript_news_p">Visita las páginas de <a href="giles-odyssey.html">Giles' Odyssey</a> y <a href="bitnix.html">BitNix</a>.</p>
+            </div>
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-inner">
+      <div class="footer-marca">
+        <img src="img/casco-bitknights.png" alt="" width="28" height="28">
+        <span data-i18n-html="footer_home">&copy; 2026 Bit Knights &middot; Desarrollo indie para MSX2</span>
+      </div>
+      <div class="footer-links">
+        <a href="giles-odyssey.html" data-i18n="nav_giles">Giles' Odyssey</a>
+        <a href="bitnix.html" data-i18n="nav_bitnix">BitNix</a>
+        <a href="https://github.com/bitknights-msx" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="noticias.js"></script>
+</body>
+</html>

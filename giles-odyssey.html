@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es" data-title-key="title_giles">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giles' Odyssey — Bit Knights (MSX2)</title>
+  <meta name="description" content="Giles' Odyssey para MSX2: un misterioso encargo en los confines de la galaxia, fichas de Giles, LYRA y la Odyssey, capturas reales en openMSX y demo jugable en WebMSX.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Giles' Odyssey — Acción y exploración para MSX2">
+  <meta property="og:description" content="Acompaña a Giles y LYRA tras los fragmentos de un antiguo medallón en una aventura llena de misterio. Demo jugable en el navegador.">
+  <meta property="og:image" content="https://bitknights-msx.github.io/img/giles-titulo.png">
+  <meta property="og:url" content="https://bitknights-msx.github.io/giles-odyssey.html">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-inner">
+      <a class="marca" href="index.html">
+        <img src="img/casco-bitknights.png" alt="Casco de Bit Knights" width="36" height="36">
+        <span>BIT KNIGHTS</span>
+      </a>
+      <div class="cabecera-acciones">
+        <nav class="nav" id="navPrincipal" aria-label="Navegación principal">
+          <a href="index.html" data-i18n="nav_noticias">Noticias</a>
+          <a class="activo-fuego" href="giles-odyssey.html" data-i18n="nav_giles">Giles' Odyssey</a>
+          <a href="bitnix.html" data-i18n="nav_bitnix">BitNix</a>
+          <a class="nav-gh" href="https://github.com/bitknights-msx" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn activo" type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO PROYECTO -->
+    <section class="hero-proyecto">
+      <div class="hero-halo hero-halo-fuego" aria-hidden="true"></div>
+      <div class="contenedor hero-proyecto-grid">
+        <div>
+          <p class="hero-kicker hero-kicker-fuego" data-i18n-html="giles_kicker">ACCIÓN Y EXPLORACIÓN &middot; MSX2</p>
+          <div class="hero-proyecto-logo">
+            <img src="img/logo-giles.png" alt="Giles' Odyssey" width="960" height="320">
+          </div>
+          <div class="badges">
+            <span class="badge badge-fuego" data-i18n="giles_b_dev">En desarrollo</span>
+            <span class="badge">MSX2 &middot; SCREEN 4</span>
+            <span class="badge">MSX-MUSIC / PSG</span>
+            <span class="badge" data-i18n="giles_b_demo">Demo jugable ES / EN</span>
+          </div>
+          <p class="hero-proyecto-desc" data-i18n-html="giles_hero_desc">
+            Acompaña al explorador <strong>Giles</strong> y a la inteligencia artificial <strong>LYRA</strong> a bordo de la <em>Odyssey</em>
+            en un encargo misterioso por planetas remotos para recuperar los fragmentos de un antiguo medallón.
+          </p>
+          <div class="acciones">
+            <a class="btn btn-fuego" href="https://axelstone.github.io/giles-odyssey-web/" target="_blank" rel="noopener" data-i18n="giles_cta_play">Jugar en el navegador (WebMSX)</a>
+            <a class="btn btn-borde" href="https://axelstone.github.io/giles-odyssey-web/giles_es.zip" target="_blank" rel="noopener" data-i18n="giles_cta_es">Demo ES (.zip)</a>
+            <a class="btn btn-borde" href="https://axelstone.github.io/giles-odyssey-web/giles_en.zip" target="_blank" rel="noopener" data-i18n="giles_cta_en">Demo EN (.zip)</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="pixel" src="img/giles-titulo.png" alt="Pantalla de título de Giles' Odyssey en MSX2">
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBNAV -->
+    <nav class="subnav" aria-label="Secciones de Giles' Odyssey">
+      <div class="contenedor subnav-inner">
+        <a href="#historia" data-i18n="giles_sub_story">La historia</a>
+        <a href="#protagonistas" data-i18n-html="giles_sub_cast">Protagonistas y nave</a>
+        <a href="#capturas" data-i18n="giles_sub_shots">Capturas reales</a>
+        <a href="#controles" data-i18n-html="giles_sub_ctrl">Controles y cómo jugar</a>
+      </div>
+    </nav>
+
+    <!-- HISTORIA -->
+    <section class="seccion" id="historia">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <p class="etiqueta etiqueta-fuego" data-i18n="giles_story_tag">SINOPSIS</p>
+          <h2 data-i18n="giles_story_h2">Un encargo rodeado de misterio</h2>
+        </div>
+
+        <div class="prosa-grid">
+          <div class="prosa">
+            <p data-i18n-html="giles_story_p1">
+              Todo comienza con un encargo en apariencia sencillo: recuperar los fragmentos de un antiguo medallón
+              dispersos en confines remotos de la galaxia. Es justo el tipo de trabajo que atrae a <strong>Giles</strong>,
+              un explorador acostumbrado a jugarse el tipo cuando hay una buena recompensa de por medio.
+            </p>
+            <p data-i18n="giles_story_p2">
+              Sin embargo, desde su primer encuentro con una enigmática hechicera queda claro que hay mucho más en juego
+              de lo que parece. Nadie dice toda la verdad sobre la reliquia, y cada pista lleva hacia preguntas todavía
+              más inquietantes.
+            </p>
+            <p data-i18n-html="giles_story_p3">
+              Junto a <strong>LYRA</strong>, la inteligencia artificial de la <em>Odyssey</em>, Giles tendrá que adentrarse
+              en mundos hostiles y solitarios donde nada es lo que parece. ¿Qué secreto guarda realmente el medallón
+              y qué le aguarda al final del viaje? Tendrás que descubrirlo por ti mismo.
+            </p>
+          </div>
+
+          <aside class="cita-historia">
+            <blockquote data-i18n="giles_quote">
+              «Dices que solo buscas una recompensa, pero veo algo más en ti. Un poder latente, un futuro de gloria y de oscuridad...»
+            </blockquote>
+            <cite data-i18n="giles_quote_cite">— La Hechicera, inicio de la aventura</cite>
+            <hr style="border:0;border-top:1px solid rgba(249,115,22,0.25);margin:16px 0;">
+            <p style="margin:0;font-size:0.9rem;color:#c9d6e8;" data-i18n="giles_quote_note">
+              La demo actual incluye secuencias cinemáticas en MSX2, desplazamiento por plataformas, acción con arma,
+              exploración e inventario en el primer planeta helado de la aventura.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROTAGONISTAS Y NAVE -->
+    <section class="seccion seccion-alt" id="protagonistas">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <p class="etiqueta etiqueta-fuego" data-i18n="giles_cast_tag">EXPEDICIÓN ODYSSEY</p>
+          <h2 data-i18n="giles_cast_h2">Protagonistas y nave</h2>
+          <p class="subtitulo" data-i18n="giles_cast_sub">Haz clic en cualquier ficha para ampliarla y leer los detalles completos.</p>
+        </div>
+
+        <div class="rejilla-fichas">
+          <figure class="ficha-card">
+            <button type="button" class="lightbox-trigger" data-pixel="false" data-src="img/ficha-giles.jpg" data-caption="Giles — Explorador terrestre al servicio de la Odyssey" data-caption-en="Giles — Earth explorer serving aboard the Odyssey">
+              <img src="img/ficha-giles.jpg" alt="Ficha de Giles, explorador de la Odyssey">
+            </button>
+            <figcaption>
+              <h3>Giles</h3>
+              <p data-i18n="giles_cast_giles_p">Explorador terrestre astuto y decidido, impulsado por la curiosidad y un gran instinto de supervivencia.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="ficha-card">
+            <button type="button" class="lightbox-trigger" data-pixel="false" data-src="img/ficha-lyra.jpg" data-caption="LYRA — Inteligencia artificial de la nave Odyssey" data-caption-en="LYRA — Artificial intelligence of the Odyssey">
+              <img src="img/ficha-lyra.jpg" alt="Ficha de LYRA, inteligencia artificial de la Odyssey">
+            </button>
+            <figcaption>
+              <h3>LYRA</h3>
+              <p data-i18n="giles_cast_lyra_p">IA avanzada de la Odyssey. Analítica, ingeniosa y con cierto sentido del humor, guía y apoya a Giles en cada misión.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="ficha-card">
+            <button type="button" class="lightbox-trigger" data-pixel="false" data-src="img/ficha-odyssey.jpg" data-caption="Odyssey — Nave de exploración (Tripulación: 1 + IA)" data-caption-en="Odyssey — Exploration vessel (Crew: 1 + AI)">
+              <img src="img/ficha-odyssey.jpg" alt="Ficha técnica de la nave Odyssey">
+            </button>
+            <figcaption>
+              <h3 data-i18n="giles_cast_ship_h3">Nave Odyssey</h3>
+              <p data-i18n="giles_cast_ship_p">Nave de exploración preparada para saltos orbitales y descensos en mundos hostiles. Tripulación: 1 piloto + IA.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPTURAS REALES EN OPENMSX -->
+    <section class="seccion" id="capturas">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <p class="etiqueta etiqueta-fuego" data-i18n="giles_shots_tag">EN MARCHA SOBRE MSX2</p>
+          <h2 data-i18n="giles_shots_h2">Capturas reales en openMSX</h2>
+          <p class="subtitulo" data-i18n-html="giles_shots_sub">Tomadas directamente ejecutando y jugando la demo <code>giles_es.dsk</code> en openMSX. Haz clic en cualquiera para ampliarla.</p>
+        </div>
+
+        <div class="galeria-3">
+          <figure class="captura-card">
+            <button type="button" class="lightbox-trigger" data-src="img/giles-juego-1.png" data-caption="Giles descendiendo por las terrazas heladas del primer sector (SCREEN 4)" data-caption-en="Giles descending the icy terraces of the first sector (SCREEN 4)">
+              <img class="pixel" src="img/giles-juego-1.png" alt="Gameplay de Giles' Odyssey en el planeta helado">
+            </button>
+            <figcaption data-i18n-html="giles_shot1_cap">Inicio en el planeta helado con el marcador <code>LIFE</code>, arma e inventario</figcaption>
+          </figure>
+
+          <figure class="captura-card">
+            <button type="button" class="lightbox-trigger" data-src="img/giles-juego-2.png" data-caption="Cruce bajo una cascada helada en el primer sector" data-caption-en="Crossing beneath a frozen waterfall in the first sector">
+              <img class="pixel" src="img/giles-juego-2.png" alt="Giles junto a una cascada helada">
+            </button>
+            <figcaption data-i18n="giles_shot2_cap">Cascadas y cornisas de hielo en pleno nivel</figcaption>
+          </figure>
+
+          <figure class="captura-card">
+            <button type="button" class="lightbox-trigger" data-src="img/giles-juego-3.png" data-caption="Restos en llamas y maquinaria abandonada en la superficie helada" data-caption-en="Burning wreckage and abandoned machinery on the frozen surface">
+              <img class="pixel" src="img/giles-juego-3.png" alt="Giles frente a restos en llamas">
+            </button>
+            <figcaption data-i18n="giles_shot3_cap">Maquinaria en llamas tras el descenso orbital</figcaption>
+          </figure>
+
+          <figure class="captura-card">
+            <button type="button" class="lightbox-trigger" data-src="img/giles-intro-medallon.png" data-caption="Cinemática inicial: la Hechicera revela los fragmentos del medallón" data-caption-en="Opening cutscene: the Sorceress reveals the fragments of the medallion">
+              <img class="pixel" src="img/giles-intro-medallon.png" alt="Cinemática de la Hechicera con el medallón">
+            </button>
+            <figcaption data-i18n="giles_shot4_cap">Intro: los fragmentos del medallón</figcaption>
+          </figure>
+
+          <figure class="captura-card">
+            <button type="button" class="lightbox-trigger" data-src="img/giles-intro-nave.png" data-caption="Cinemática inicial: la Odyssey aproximándose al primer planeta helado" data-caption-en="Opening cutscene: the Odyssey approaching the first icy planet">
+              <img class="pixel" src="img/giles-intro-nave.png" alt="Nave Odyssey llegando al planeta helado">
+            </button>
+            <figcaption data-i18n="giles_shot5_cap">Intro: aproximación orbital de la Odyssey</figcaption>
+          </figure>
+
+          <figure class="captura-card">
+            <button type="button" class="lightbox-trigger" data-src="img/giles-intro-capsula.png" data-caption="Cinemática inicial: aterrizaje de la cápsula en el mundo helado" data-caption-en="Opening cutscene: landing capsule touching down on the ice world">
+              <img class="pixel" src="img/giles-intro-capsula.png" alt="Cápsula aterrizando en la nieve">
+            </button>
+            <figcaption data-i18n="giles_shot6_cap">Intro: descenso de la cápsula sobre la nieve</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTROLES Y COMO JUGAR -->
+    <section class="seccion seccion-alt" id="controles">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <p class="etiqueta etiqueta-fuego" data-i18n="giles_tech_tag">FICHA TÉCNICA</p>
+          <h2 data-i18n="giles_tech_h2">Controles y cómo jugar</h2>
+        </div>
+
+        <div class="dos-col">
+          <div class="panel">
+            <h3 data-i18n="giles_ctrl_h3">Controles en MSX2 y WebMSX</h3>
+            <table class="tabla-datos">
+              <thead>
+                <tr><th data-i18n="giles_ctrl_th1">Acción</th><th data-i18n="giles_ctrl_th2">Teclado</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-i18n="giles_ctrl_move">Moverse</td><td data-i18n="giles_ctrl_move_k">Flechas de cursor</td></tr>
+                <tr><td data-i18n="giles_ctrl_fire">Disparar / aceptar</td><td data-i18n-html="giles_ctrl_fire_k"><code>ESPACIO</code> o <code>Z</code></td></tr>
+                <tr><td data-i18n="giles_ctrl_jump">Saltar</td><td data-i18n-html="giles_ctrl_jump_k"><code>M</code> o <code>SHIFT</code></td></tr>
+                <tr><td data-i18n="giles_ctrl_pause">Pausa</td><td><code>F1</code></td></tr>
+                <tr><td data-i18n="giles_ctrl_menu">Menú</td><td><code>ESC</code></td></tr>
+              </tbody>
+            </table>
+            <p class="nota-peq" data-i18n="giles_ctrl_note">Compatible también con joystick MSX y mandos USB / gamepad en WebMSX.</p>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="giles_req_h3">Requisitos de la demo</h3>
+            <table class="tabla-datos">
+              <tbody>
+                <tr><td data-i18n="giles_req_comp">Ordenador</td><td data-i18n="giles_req_comp_v">MSX2 (o emulador openMSX / WebMSX)</td></tr>
+                <tr><td data-i18n="giles_req_ram">RAM</td><td data-i18n="giles_req_ram_v">512 KB recomendados</td></tr>
+                <tr><td data-i18n="giles_req_disk">Disco</td><td data-i18n-html="giles_req_disk_v">Disco duro virtual (<code>giles_es.dsk</code> / <code>giles_en.dsk</code>) con Sunrise ATA-IDE</td></tr>
+                <tr><td data-i18n="giles_req_vid">Vídeo</td><td data-i18n-html="giles_req_vid_v">V9938 &middot; SCREEN 4 (juego) y SCREEN 5/7 (cinemáticas)</td></tr>
+                <tr><td data-i18n="giles_req_aud">Audio</td><td data-i18n="giles_req_aud_v">PSG y soporte MSX-MUSIC (FM-PAC)</td></tr>
+                <tr><td data-i18n="giles_req_lang">Idiomas</td><td data-i18n="giles_req_lang_v">Español e inglés</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel-cta panel-cta-fuego">
+          <div>
+            <h3 data-i18n="giles_cta_h3">¿Listo para comenzar la expedición?</h3>
+            <p data-i18n="giles_cta_p">Puedes probar la demo ahora mismo desde el navegador sin instalar nada, o descargar el disco para jugar en tu emulador o MSX2.</p>
+          </div>
+          <div class="acciones" style="margin-top:0;">
+            <a class="btn btn-fuego" href="https://axelstone.github.io/giles-odyssey-web/" target="_blank" rel="noopener" data-i18n="giles_cta_open">Abrir en WebMSX</a>
+            <a class="btn btn-borde" href="https://axelstone.github.io/giles-odyssey-web/giles_es.zip" target="_blank" rel="noopener" data-i18n="giles_cta_dl">Descargar ES</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-inner">
+      <div class="footer-marca">
+        <img src="img/casco-bitknights.png" alt="" width="28" height="28">
+        <span data-i18n-html="footer_giles">&copy; 2026 Bit Knights &middot; Giles' Odyssey</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_noticias">Noticias</a>
+        <a href="bitnix.html" data-i18n="nav_bitnix">BitNix</a>
+        <a href="https://axelstone.github.io/giles-odyssey-web/" target="_blank" rel="noopener">WebMSX</a>
+        <a href="https://github.com/bitknights-msx" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada" hidden>
+    <button class="lightbox-cerrar" id="lightboxCerrar" type="button" aria-label="Cerrar">&times;</button>
+    <figure class="lightbox-fig">
+      <img class="pixel" id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="noticias.js"></script>
+</body>
+</html>
