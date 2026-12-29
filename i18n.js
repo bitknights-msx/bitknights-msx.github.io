@@ -86,7 +86,7 @@
     giles_req_vid: "Video",
     giles_req_vid_v: "V9938 &middot; SCREEN 4 (gameplay) and SCREEN 5/7 (cutscenes)",
     giles_req_aud: "Audio",
-    giles_req_aud_v: "MSX-Audio and PSG (SFX)",
+    giles_req_aud_v: "MSX-Music + PSG (SFX)",
     giles_req_lang: "Languages",
     giles_req_lang_v: "Spanish and English",
     giles_cta_h3: "Ready to start the expedition?",
