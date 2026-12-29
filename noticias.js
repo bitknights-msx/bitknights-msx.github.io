@@ -35,8 +35,8 @@ var BITKNIGHTS_NOTICIAS = [
   {
     fecha: "2026",
     proyecto: "BitNix",
-    titulo: "Proyecto clasificado: BitNix se desvelará en la próxima RU",
-    titulo_en: "Classified project: BitNix will be revealed at the next RU",
+    titulo: "Proyecto clasificado: BitNix se desvelará en la próxima RU de Sevilla",
+    titulo_en: "Classified project: BitNix will be revealed at the next Seville RU",
     resumen: "Llevamos meses trabajando en secreto en nuestro proyecto más ambicioso para MSX. Por ahora no podemos contar nada más... solo que cuando lo veas en directo, va a dar mucho que hablar.",
     resumen_en: "We have been working in secret for months on our most ambitious MSX project yet. We cannot say anything else for now — only that once you see it live, it will give people plenty to talk about.",
     imagen: "img/giles-bitknights-msx.png",
