@@ -80,7 +80,7 @@
     giles_req_comp: "Computer",
     giles_req_comp_v: "MSX2 (or openMSX / WebMSX emulator)",
     giles_req_ram: "RAM",
-    giles_req_ram_v: "512 KB recommended",
+    giles_req_ram_v: "128 KB",
     giles_req_disk: "Disk",
     giles_req_disk_v: "Virtual hard disk (<code>giles_es.dsk</code> / <code>giles_en.dsk</code>) with Sunrise ATA-IDE",
     giles_req_vid: "Video",
